@@ -1,0 +1,29 @@
+# Table Order Helper
+
+這專案是要製作訂閱制桌邊點餐系統
+
+&#x1F680;目前階段：企劃階段
+
+預計的企劃文件
+- [PR-FAQ](docs/prfaq.md): 產品構想
+- [DESIGN Doc](docs/design/): 設計文件
+- [ADR](docs/adr/): 技術決策紀錄
+
+## 開發流程
+
+- `main`只能透過branch做pull request合併
+- 文件和程式碼放在同一個目錄管理(doc as code)
+
+## 專案結構
+
+```
+.
+├─doc/
+├─frontend/
+├─backend/
+├─openapi/
+
+```
+
+
+
