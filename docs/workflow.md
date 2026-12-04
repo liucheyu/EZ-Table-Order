@@ -1,8 +1,3 @@
-這是一份可以直接放進新專案（例如 `docs/workflow.md` 或 `CONTRIBUTING.md`）的 Markdown 開發與協作指南，整合了前面討論的 **PR/FAQ → Architecture Overview → ADR → Tech Stack / Dev Env → GitHub Issue / Branch / PR 循環** 完整流程。
-
-你可以直接複製下方內容存檔，並依專案實際需求微調目錄名稱或分支前綴：
-
-```markdown
 # 專案設計、文件維護與 GitHub 開發工作流指南
 
 本文件定義專案從「產品構想、系統架構設計、技術決策」到「日常功能開發與 GitHub 協作」的標準流程，確保程式碼、文件與架構決策維持一致且可追溯。
@@ -17,20 +12,20 @@
 project-root/
 ├── README.md                  # 專案入口：簡介、技術棧摘要、快速啟動、文件導覽
 ├── CONTRIBUTING.md            # 協作規範：分支命名、Commit 規則、PR 檢查清單（或併入本檔）
+├── api/
+│   └── openapi.yaml       # 【介面契約】API 規格定義（前後端或模組對接基準）
 └── docs/
     ├── prfaq.md               # 【產品願景】Why & What：目標客群、解決痛點、核心價值
+    ├── roadmap.md             # 【版本規劃】Now / Next / Later，定期檢視
     ├── tech-stack.md          # 【技術總表】目前採用的技術棧、版本基準與對應 ADR 索引
     ├── development.md         # 【開發環境】本機環境建置、依賴啟動、環境變數與常用指令
     ├── workflow.md            # 【工作流程】本文件：設計與 GitHub 開發協作規範
     ├── architecture/
     │   ├── overview.md        # 【系統藍圖】整體架構、模組邊界、資料流與部署拓撲（持續更新）
     │   └── data-flow.md       # 【資料規格】核心資料流轉、狀態機、錯誤處理與冪等設計
-    ├── api/
-    │   └── openapi.yaml       # 【介面契約】API 規格定義（前後端或模組對接基準）
     └── adr/                   # 【決策紀錄】Architecture Decision Records（只增不改）
         ├── 0000-template.md
         └── 0001-....md
-
 ```
 
 ### 各類文件的定位與維護原則
@@ -119,7 +114,7 @@ git checkout -b feat/12-user-authentication
 
 在發出 PR 前，確認本次程式碼異動是否影響既有文件，**務必在同一個分支與 PR 中順手更新**，不另開「以後補文件」的工單：
 
-* 新增或修改 API → 更新 `docs/api/openapi.yaml`
+* 新增或修改 API → 更新 `api/openapi.yaml`
 * 新增環境變數、套件或啟動指令 → 更新 `docs/development.md` 與 `.env.example`
 * 調整跨模組架構或資料流 → 更新 `docs/architecture/overview.md` 或 `data-flow.md`
 * 推翻既有重大技術決策 → 新增 `docs/adr/XXXX-*.md` 並更新舊 ADR 狀態
@@ -162,6 +157,3 @@ git push -u origin feat/12-user-authentication
 | 開發途中發現原選型踩雷，決定更換技術方案 | **是** | `docs/` 或 `refactor/` | 新增 `adr/`（標記舊 ADR 為 `Superseded`）+ 更新 `tech-stack.md`、`development.md` |
 | 調整函式命名、區域變數或單一檔案內部重構 | 視規模而定 | `refactor/` | 無需更新架構文件 |
 
-```
-
-```
