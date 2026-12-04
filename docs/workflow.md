@@ -1,7 +1,3 @@
-這是一份可以直接放進新專案（例如 `docs/workflow.md` 或 `CONTRIBUTING.md`）的 Markdown 開發與協作指南，整合了前面討論的 **PR/FAQ → Architecture Overview → ADR → Tech Stack / Dev Env → GitHub Issue / Branch / PR 循環** 完整流程。
-
-你可以直接複製下方內容存檔，並依專案實際需求微調目錄名稱或分支前綴：
-
 # 專案設計、文件維護與 GitHub 開發工作流指南
 
 本文件定義專案從「產品構想、系統架構設計、技術決策」到「日常功能開發與 GitHub 協作」的標準流程，確保程式碼、文件與架構決策維持一致且可追溯。
@@ -12,6 +8,7 @@
 
 專案採用 **Docs-as-Code（文件即程式碼）** 原則，所有設計與決策文件皆納入 Git 版控，與程式碼同步演進。
 
+```text
 project-root/
 ├── README.md                  # 專案入口：簡介、技術棧摘要、快速啟動、文件導覽
 ├── CONTRIBUTING.md            # 協作規範：分支命名、Commit 規則、PR 檢查清單（或併入本檔）
@@ -28,6 +25,7 @@ project-root/
     └── adr/                   # 【決策紀錄】Architecture Decision Records（只增不改）
         ├── 0000-template.md
         └── 0001-....md
+```
 
 ### 各類文件的定位與維護原則
 
@@ -158,4 +156,3 @@ git push -u origin feat/12-user-authentication
 | 開發途中發現原選型踩雷，決定更換技術方案 | **是** | `docs/` 或 `refactor/` | 新增 `adr/`（標記舊 ADR 為 `Superseded`）+ 更新 `tech-stack.md`、`development.md` |
 | 調整函式命名、區域變數或單一檔案內部重構 | 視規模而定 | `refactor/` | 無需更新架構文件 |
 
-```
