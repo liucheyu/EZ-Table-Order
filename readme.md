@@ -1,4 +1,4 @@
-# Table Order Helper
+# EZ Table Order
 
 這專案是要製作訂閱制桌邊點餐系統
 
@@ -6,7 +6,7 @@
 
 預計的企劃文件
 - [PR-FAQ](docs/prfaq.md): 產品構想
-- [DESIGN Doc](docs/design/): 設計文件
+- [DESIGN Doc](docs/architecture/): 設計文件
 - [ADR](docs/adr/): 技術決策紀錄
 
 ## 開發流程
@@ -18,7 +18,7 @@
 
 ```
 .
-├─doc/
+├─docs/
 ├─frontend/
 ├─backend/
 ├─api/
