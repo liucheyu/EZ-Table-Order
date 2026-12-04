@@ -16,6 +16,7 @@ project-root/
 │   └── openapi.yaml       # 【介面契約】API 規格定義（前後端或模組對接基準）
 └── docs/
     ├── prfaq.md               # 【產品願景】Why & What：目標客群、解決痛點、核心價值
+    ├── roadmap.md             # 【版本規劃】Now / Next / Later，定期檢視
     ├── tech-stack.md          # 【技術總表】目前採用的技術棧、版本基準與對應 ADR 索引
     ├── development.md         # 【開發環境】本機環境建置、依賴啟動、環境變數與常用指令
     ├── workflow.md            # 【工作流程】本文件：設計與 GitHub 開發協作規範
@@ -113,7 +114,7 @@ git checkout -b feat/12-user-authentication
 
 在發出 PR 前，確認本次程式碼異動是否影響既有文件，**務必在同一個分支與 PR 中順手更新**，不另開「以後補文件」的工單：
 
-* 新增或修改 API → 更新 `docs/api/openapi.yaml`
+* 新增或修改 API → 更新 `api/openapi.yaml`
 * 新增環境變數、套件或啟動指令 → 更新 `docs/development.md` 與 `.env.example`
 * 調整跨模組架構或資料流 → 更新 `docs/architecture/overview.md` 或 `data-flow.md`
 * 推翻既有重大技術決策 → 新增 `docs/adr/XXXX-*.md` 並更新舊 ADR 狀態

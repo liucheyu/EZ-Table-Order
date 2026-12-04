@@ -6,6 +6,7 @@
 
 預計的企劃文件
 - [PR-FAQ](docs/prfaq.md): 產品構想
+- [Roadmap](docs/roadmap.md): 版本規劃
 - [DESIGN Doc](docs/architecture/): 設計文件
 - [ADR](docs/adr/): 技術決策紀錄
 
@@ -18,9 +19,9 @@
 
 ```
 .
-my-project/
 ├── docs/
 │   ├── prfaq.md
+│   ├── roadmap.md
 │   ├── architecture/
 │   └── adr/
 ├── api/
