@@ -1,36 +1,24 @@
 # EZ Table Order
 
-這專案是要製作訂閱制桌邊點餐系統
+讓台灣的小型自營餐飲店，只用手機就能開始桌邊 QR Code 點餐，資料存在雲端不怕遺失。
 
-&#x1F680;目前階段：企劃階段
+## 目前狀態
 
-預計的企劃文件
-- [PR-FAQ](docs/prfaq.md): 產品構想
-- [Roadmap](docs/roadmap.md): 版本規劃
-- [DESIGN Doc](docs/architecture/): 設計文件
-- [ADR](docs/adr/): 技術決策紀錄
+🚀 企劃階段：PR/FAQ 已完成，下一步是 Architecture Overview 與技術選型 ADR。
+版本規劃請見 [Roadmap](docs/roadmap.md)。
 
-## 開發流程
+## 文件
 
-- `main`只能透過branch做pull request合併
-- 文件和程式碼放在同一個目錄管理(doc as code)
+| 文件 | 說明 |
+|---|---|
+| [PR/FAQ](docs/prfaq.md) | 產品構想：為誰解決什麼問題、這版不做什麼 |
+| [Roadmap](docs/roadmap.md) | 版本規劃（Now / Next / Later） |
+| [Workflow](docs/workflow.md) | 文件維護與 GitHub 開發流程 |
 
-## 專案結構
+設計文件（`docs/architecture/`）與技術決策紀錄（`docs/adr/`）建立後會加入此表。
 
-```
-.
-├── docs/
-│   ├── prfaq.md
-│   ├── roadmap.md
-│   ├── architecture/
-│   └── adr/
-├── api/
-├── db/migrations/
-├── src/
-├── tests/
-└── .github/
+## 開發規則
 
-```
-
-
-
+- `main` 只能透過 Pull Request 合併
+- 文件與程式碼放在同一個 repo 管理（Docs as Code）
+- 詳細流程見 [workflow.md](docs/workflow.md)
