@@ -21,7 +21,7 @@
 ├─doc/
 ├─frontend/
 ├─backend/
-├─openapi/
+├─api/
 
 ```
 
