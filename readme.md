@@ -18,10 +18,16 @@
 
 ```
 .
-├─docs/
-├─frontend/
-├─backend/
-├─api/
+my-project/
+├── docs/
+│   ├── prfaq.md
+│   ├── architecture/
+│   ├── adr/
+│   └── api/
+├── db/migrations/
+├── src/
+├── tests/
+└── .github/
 
 ```
 
