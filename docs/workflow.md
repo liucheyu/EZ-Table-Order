@@ -12,6 +12,8 @@
 project-root/
 ├── README.md                  # 專案入口：簡介、技術棧摘要、快速啟動、文件導覽
 ├── CONTRIBUTING.md            # 協作規範：分支命名、Commit 規則、PR 檢查清單（或併入本檔）
+├── api/
+│   └── openapi.yaml       # 【介面契約】API 規格定義（前後端或模組對接基準）
 └── docs/
     ├── prfaq.md               # 【產品願景】Why & What：目標客群、解決痛點、核心價值
     ├── tech-stack.md          # 【技術總表】目前採用的技術棧、版本基準與對應 ADR 索引
@@ -20,8 +22,6 @@ project-root/
     ├── architecture/
     │   ├── overview.md        # 【系統藍圖】整體架構、模組邊界、資料流與部署拓撲（持續更新）
     │   └── data-flow.md       # 【資料規格】核心資料流轉、狀態機、錯誤處理與冪等設計
-    ├── api/
-    │   └── openapi.yaml       # 【介面契約】API 規格定義（前後端或模組對接基準）
     └── adr/                   # 【決策紀錄】Architecture Decision Records（只增不改）
         ├── 0000-template.md
         └── 0001-....md
