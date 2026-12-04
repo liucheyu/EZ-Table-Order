@@ -22,8 +22,8 @@ my-project/
 ├── docs/
 │   ├── prfaq.md
 │   ├── architecture/
-│   ├── adr/
-│   └── api/
+│   └── adr/
+├── api/
 ├── db/migrations/
 ├── src/
 ├── tests/
