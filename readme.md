@@ -12,6 +12,7 @@
 | 文件 | 說明 |
 |---|---|
 | [PR/FAQ](docs/prfaq.md) | 產品構想：為誰解決什麼問題、這版不做什麼 |
+| [PRD](docs/prd.md) | 產品需求文件範例：依 PR/FAQ 改寫，示範 PRD 寫法 |
 | [Roadmap](docs/roadmap.md) | 版本規劃（Now / Next / Later） |
 | [Workflow](docs/workflow.md) | 文件維護與 GitHub 開發流程 |
 
